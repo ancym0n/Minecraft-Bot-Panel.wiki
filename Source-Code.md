@@ -19,6 +19,7 @@ cd Minecraft-Bot-Panel
 3. Install the dependencies:
 ```bash
 npm install
+```
 4. Start the application:
 ```bash
 npm run start
