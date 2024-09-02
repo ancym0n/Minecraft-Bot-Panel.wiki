@@ -89,8 +89,8 @@ function script(bot, log, clearLog, getOption, scriptRepeater) {
 }
 ```
 ## Custom Function: log(text)
-log(text) "logs" the text you've provided into the MCBP's logs tab.
+`log(text)` "logs" the text you've provided into the MCBP's logs tab.
 ## Custom Function: clearLog(text)
-clearLog(text) clears every __already__ logged message that include provided text.
+`clearLog(text)` clears every __already__ logged message that include provided text.
 ## Function: bot()
 [Mineflayer Documentation](https://prismarinejs.github.io/mineflayer/#/)
